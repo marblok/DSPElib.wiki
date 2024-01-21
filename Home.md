@@ -10,7 +10,11 @@ The main idea of the library is that DSP algorithm blocks correspond directly to
 which allows the DSP algorithm to be implemented based on their block diagrams in a simplified manner.
 The algorithm is implemented by clocks definitions, objects (procesisng blocks) creation, and definition of connections between particular inputs and outputs.
 
-[[_TOC_]]
+- [Basic code example](#basic-code-example)
+- [Features](#features)
+- [More details](#more-details)
+
+(<tiny><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></tiny>)
 
 ## Basic code example
 ~~~C++
