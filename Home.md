@@ -63,6 +63,6 @@ int main(void)
 
 - [Library documentation page](DSPElib-documentation)
 - [Library presentation (in English)](docs/DSPE_leaflet_04_2010_v_2023.pdf)
-- [Library presentation (in Polish)](docs/DSPElib prezentacja 2023_11_10.pdf)
+- [Library presentation (in Polish)](docs/DSPElib%20prezentacja%202023_11_10.pdf)
 - [Notes on library use with Visual Studio Code](VSCode-DSPElib-readme)
 - [Notes on library use with Visual Studio 2019](VS2019-DSPElib-readme)
