@@ -1,0 +1,224 @@
+Signal processing in this application is built on
+DSP Engine ver. 0.15.029 Copyright (C) 2005-2010 Marek Blok
+
+Info(DSP_component::CheckInputsOfAllComponents): Start
+Info(  Number of checked components): 5 (0 copy blocks & 1 autosplitters)
+
+Info(DSP_component::CheckInputsOfAllComponents): End
+Info(DSP_socket::TryConnect): connection established (10056)
+Info(DSP_socket::TryConnect): connected and ready to write (1)
+Info(DSP_socket::TryConnect): SerwerObjectID has been sent
+Info(DSPu_SOCKETinput::OutputExecute): THIS->ReadConnectionData
+Info(DSPu_SOCKETinput::ReadConnectionData): more data expected: in_counter = 2; expected_data_size = 4
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 4; state = 0; expected_data_size = 4
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 6; state = 1; expected_data_size = 2
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 8; state = 2; expected_data_size = 2
+Info(DSPu_SOCKETinput::ReadConnectionData): DSP_SID_Fp
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 12; state = 3; expected_data_size = 4
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 14; state = 1; expected_data_size = 2
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 16; state = 2; expected_data_size = 2
+Info(DSPu_SOCKETinput::ReadConnectionData): DSP_SID_Offset
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 20; state = 3; expected_data_size = 4
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 22; state = 1; expected_data_size = 2
+Info(DSPu_SOCKETinput::ReadConnectionData): in_counter_recv = 22
+Info(MAIN): 1 (1024)
+
+Info(MAIN): 2 (1024)
+
+Info(MAIN): 3 (1024)
+
+Info(MAIN): 4 (1024)
+
+Info(MAIN): 5 (1024)
+
+Info(MAIN): 6 (1024)
+
+Info(MAIN): 7 (1024)
+
+Info(MAIN): 8 (1024)
+
+Info(MAIN): 9 (1024)
+
+Info(MAIN): 10 (1024)
+
+Info(MAIN): 11 (1024)
+
+Info(MAIN): 12 (1024)
+
+Info(MAIN): 13 (1024)
+
+Info(MAIN): 14 (1024)
+
+Info(MAIN): 15 (1024)
+
+Info(MAIN): 16 (1024)
+
+Info(MAIN): 17 (1024)
+
+Info(MAIN): 18 (1024)
+
+Info(MAIN): 19 (1024)
+
+Info(MAIN): 20 (1024)
+
+Info(MAIN): 21 (1024)
+
+Info(MAIN): 22 (1024)
+
+Info(MAIN): 23 (1024)
+
+Info(MAIN): 24 (1024)
+
+Info(MAIN): 25 (1024)
+
+Info(MAIN): 26 (1024)
+
+Info(MAIN): 27 (1024)
+
+Info(MAIN): 28 (1024)
+
+Info(MAIN): 29 (1024)
+
+Info(MAIN): 30 (1024)
+
+Info(MAIN): 31 (1024)
+
+Info(MAIN): 32 (1024)
+
+Info(MAIN): 33 (1024)
+
+Info(MAIN): 34 (1024)
+
+Info(MAIN): 35 (1024)
+
+Info(MAIN): 36 (1024)
+
+Info(MAIN): 37 (1024)
+
+Info(MAIN): 38 (1024)
+
+Info(MAIN): 39 (1024)
+
+Info(MAIN): 40 (1024)
+
+Info(MAIN): 41 (1024)
+
+Info(MAIN): 42 (1024)
+
+Info(MAIN): 43 (1024)
+
+Info(MAIN): 44 (1024)
+
+Info(MAIN): 45 (1024)
+
+Info(MAIN): 46 (1024)
+
+Info(MAIN): 47 (1024)
+
+Info(MAIN): 48 (1024)
+
+Info(MAIN): 49 (1024)
+
+Info(MAIN): 50 (1024)
+
+Info(MAIN): 51 (1024)
+
+Info(MAIN): 52 (1024)
+
+Info(MAIN): 53 (1024)
+
+Info(MAIN): 54 (1024)
+
+Info(MAIN): 55 (1024)
+
+Info(MAIN): 56 (1024)
+
+Info(MAIN): 57 (1024)
+
+Info(MAIN): 58 (1024)
+
+Info(MAIN): 59 (1024)
+
+Info(MAIN): 60 (1024)
+
+Info(MAIN): 61 (1024)
+
+Info(MAIN): 62 (1024)
+
+Info(MAIN): 63 (1024)
+
+Info(MAIN): 64 (1024)
+
+Info(MAIN): 65 (1024)
+
+Info(MAIN): 66 (1024)
+
+Info(MAIN): 67 (1024)
+
+Info(MAIN): 68 (1024)
+
+Info(MAIN): 69 (1024)
+
+Info(MAIN): 70 (1024)
+
+Info(MAIN): 71 (1024)
+
+Info(MAIN): 72 (1024)
+
+Info(MAIN): 73 (1024)
+
+Info(MAIN): 74 (1024)
+
+Info(MAIN): 75 (1024)
+
+Info(MAIN): 76 (1024)
+
+Info(MAIN): 77 (1024)
+
+Info(MAIN): 78 (1024)
+
+Info(MAIN): 79 (1024)
+
+Info(MAIN): 80 (1024)
+
+Info(MAIN): 81 (1024)
+
+Info(MAIN): 82 (1024)
+
+Info(MAIN): 83 (1024)
+
+Info(MAIN): 84 (1024)
+
+Info(MAIN): 85 (1024)
+
+Info(MAIN): 86 (1024)
+
+Info(MAIN): 87 (1024)
+
+Info(MAIN): 88 (1024)
+
+Info(MAIN): 89 (1024)
+
+Info(MAIN): 90 (1024)
+
+Info(MAIN): 91 (1024)
+
+Info(MAIN): 92 (1024)
+
+Info(MAIN): 93 (1024)
+
+Info(MAIN): 94 (1024)
+
+Info(MAIN): 95 (1024)
+
+Info(MAIN): 96 (1024)
+
+Info(MAIN): 97 (1024)
+
+Info(MAIN): 98 (1024)
+
+Info(MAIN): 99 (1024)
+
+Info(DSPu_SOCKETinput::OutputExecute): connection has been closed
+Info(MAIN): 100 (0)
+

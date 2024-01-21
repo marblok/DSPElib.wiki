@@ -1,0 +1,64 @@
+/* This is output of DSP_clock::SchemeToDOTfile */
+/* Signal processing in this application is built on DSP Engine ver. 0.15.029 Copyright (C) 2005-2010 Marek Blok */
+
+digraph TEST {
+  subgraph BLOCKS {
+    mixed_1 [label="{DDScos | {<out0> }}",shape=record];
+    mixed_1[color=red];
+    clock_00874F48 -> mixed_1 [style=dotted, constraint=false, color=red];
+
+
+    mixed_1:out0 -> block_4:in0;
+
+
+    block_4 [label="{{<in0>  | <in1> } | Real\ multiplication | {<out0> }}",shape=record];
+    block_4:out0 -> block_5:in0;
+
+
+    block_5 [label="{{<in0> } | SOCKEToutput}",shape=record];
+
+
+    mixed_3 [label="{{<in0> } | Zeroinserter | {<out0> }}",shape=record];
+    mixed_3[color=red];
+    clock_00874F48 -> mixed_3 [style=dotted, constraint=false, color=red];
+
+
+    mixed_3:out0 -> block_4:in1;
+
+
+    source_2 [label="{MORSEkey | {<out0> }}",shape=record];
+    source_2[color=red];
+    clock_00878CF0 -> source_2 [style=dotted, constraint=false, color=red];
+
+
+    source_2:out0 -> auto_8;
+
+
+    auto_8 [shape=point];
+    auto_8 -> mixed_6:in0 [color=red];
+    auto_8 -> mixed_3:in0 [color=royalblue2];
+
+
+    mixed_6 [label="{{<in0> } | Raw\ decimator | {<out0> }}",shape=record];
+    mixed_6[color=red];
+    clock_021F8EB8 -> mixed_6 [style=dotted, constraint=false, color=red];
+
+
+    mixed_6:out0 -> block_7:in0;
+
+
+    block_7 [label="{{<in0> } | FILEoutput}",shape=record];
+
+
+    style=invis;
+  }
+
+    subgraph cluster_clock_group_0 {
+      clock_00874F48 [shape=box,peripheries=2,label = "cycle length=1",color=red];
+      clock_00878CF0 [shape=box,label = "cycle length=8",color=red];
+      clock_00874F48 -> clock_00878CF0;
+      clock_021F8EB8 [shape=box,label = "cycle length=40",color=red];
+      clock_00878CF0 -> clock_021F8EB8;
+      label = "Clocks group #0";
+    }
+}

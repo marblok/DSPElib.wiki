@@ -1,0 +1,5 @@
+- Dodać stronę z dostępem do publikacji
+  - dodać prezentacje z tych konferencji
+- Dodać stronę z prezentacjami na temat DSPE
+ - zaktualizować opisy dobieżącej wersji biblioteki
+

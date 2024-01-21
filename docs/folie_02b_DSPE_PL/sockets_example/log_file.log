@@ -1,0 +1,38 @@
+Signal processing in this application is built on
+DSP Engine ver. 0.13.027 Copyright (C) 2005-2008 Marek Blok
+
+Info(Hello): World !!!
+Info(DSPu_WaveInput::Init): >> MONO, Fs=22050, 16bits
+Info(  Number of checked components): 2
+
+Info(MAIN): 1
+
+Info(MAIN): 2
+
+Info(MAIN): 3
+
+Info(MAIN): 4
+
+Info(MAIN): 5
+
+Info(MAIN): 6
+
+Info(MAIN): 7
+
+Info(MAIN): 8
+
+Info(MAIN): 9
+
+Info(MAIN): 10
+
+Info(MAIN): 11
+
+Info(MAIN): 12
+
+Info(MAIN): 13
+
+Info(MAIN): 14
+
+Info(MAIN): 15
+
+Error(MAIN): end

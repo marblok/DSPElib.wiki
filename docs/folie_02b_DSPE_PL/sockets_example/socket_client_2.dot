@@ -1,0 +1,42 @@
+/* This is output of DSP_clock::SchemeToDOTfile */
+/* Signal processing in this application is built on DSP Engine ver. 0.15.029 Copyright (C) 2005-2010 Marek Blok */
+
+digraph TEST {
+  subgraph BLOCKS {
+    mixed_2 [label="{{<in0> } | SamplingRateConversion | {<out0> }}",shape=record];
+    mixed_2[color=red];
+    clock_020C1E88 -> mixed_2 [style=dotted, constraint=false, color=red];
+
+
+    mixed_2:out0 -> auto_5;
+
+
+    auto_5 [shape=point];
+    auto_5 -> block_4:in0 [color=red];
+    auto_5 -> block_3:in0 [color=royalblue2];
+
+
+    block_4 [label="{{<in0> } | FILEoutput}",shape=record];
+
+
+    block_3 [label="{{<in0> } | AudioOutput}",shape=record];
+
+
+    source_1 [label="{SOCKETinput | {<out0> }}",shape=record];
+    source_1[color=red];
+    clock_02089438 -> source_1 [style=dotted, constraint=false, color=red];
+
+
+    source_1:out0 -> mixed_2:in0;
+
+
+    style=invis;
+  }
+
+    subgraph cluster_clock_group_0 {
+      clock_020C1E88 [shape=box,label = "cycle length=320",color=red];
+      clock_02089438 [shape=box,peripheries=2,label = "cycle length=441",color=red];
+      clock_020C1E88 -> clock_02089438;
+      label = "Clocks group #0";
+    }
+}

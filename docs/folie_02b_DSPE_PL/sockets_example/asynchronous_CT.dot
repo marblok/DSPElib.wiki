@@ -1,0 +1,85 @@
+/* This is output of DSP_clock::SchemeToDOTfile */
+/* Signal processing in this application is built on DSP Engine ver. 0.15.029 Copyright (C) 2005-2010 Marek Blok */
+
+digraph TEST {
+  subgraph BLOCKS {
+    source_1 [label="{WaveInput | {<out0> }}",shape=record];
+    source_1[color=red];
+    clock_00AB4EE8 -> source_1 [style=dotted, constraint=false, color=red];
+
+
+    source_1:out0 -> auto_11;
+
+
+    auto_11 [shape=point];
+    auto_11 -> mixed_10:in0 [color=red];
+    auto_11 -> block_2:in0 [color=royalblue2];
+
+
+    block_2 [label="{{<in0> } | ABS | {<out0> }}",shape=record];
+    block_2:out0 -> block_3:in0;
+
+
+    block_3 [label="{{<in0> } | Amplifier | {<out0> }}",shape=record];
+    block_3:out0 -> block_4:in0;
+
+
+    block_4 [label="{{<in0>  | <in1> } | Addition | {<out0> }}",shape=record];
+    block_4:out0 -> block_9:in0;
+
+    block_4_const_in1 [shape=none,label=0.900];
+    block_4_const_in1 -> block_4:in1 [color=royalblue2];
+
+    block_9 [label="{{<in0> } | ClockTrigger}",shape=record,penwidth=3.0,color=royalblue2];
+
+
+    mixed_5 [label="{{<in0> } | Hold | {<out0> }}",shape=record];
+    mixed_5[color=red];
+    clock_00AB4EE8 -> mixed_5 [style=dotted, constraint=false, color=red];
+
+
+    mixed_5:out0 -> block_6:in0;
+
+
+    block_6 [label="{{<in0> } | Amplifier | {<out0> }}",shape=record];
+    block_6:out0 -> auto_12;
+
+
+    auto_12 [shape=point];
+    auto_12 -> block_8:in0 [color=red];
+    auto_12 -> block_7:in0 [color=royalblue2];
+
+
+    block_8 [label="{{<in0> } | FILEoutput}",shape=record];
+
+
+    block_7 [label="{{<in0> } | AudioOutput}",shape=record];
+
+
+    mixed_10 [label="{{<in0> } | SampleSelector | {<out0> }}",shape=record];
+    mixed_10[color=royalblue2];
+    clock_00AB8F90 -> mixed_10 [style=dotted, constraint=false, color=royalblue2];
+
+
+    mixed_10:out0 -> mixed_5:in0;
+
+
+    style=invis;
+  }
+
+  block_9 -> clock_00AB8F90 [style=dashed,color=royalblue2];
+    clock_00AB4EE8 -> mixed_10 [style=dashed, constraint=false, color=red];
+
+
+    clock_00AB8F90 -> mixed_5 [style=dashed, constraint=false, color=royalblue2];
+
+
+    subgraph cluster_clock_group_0 {
+      clock_00AB4EE8 [shape=box,peripheries=2,label = "cycle length=1",color=red];
+      label = "Clocks group #0";
+    }
+    subgraph cluster_clock_group_1 {
+      clock_00AB8F90 [shape=box,peripheries=2,label = "cycle length=1",color=royalblue2];
+      label = "Clocks group #1";
+    }
+}
