@@ -2,13 +2,15 @@
 
 The DSPElib is a C++ library for rapid multirate digital signal processing (DSP) standalone applications development.
 The library provides extensive support for standalone DSP applications implementation and debugging. 
-It has been prepared maily for the use with open gcc compiler in Windows (with MinGW) and Linux. 
-Recent library version provide initial implementation of audio input and output blocks also for Linux based on ALSA library.
-Nevertheless, the library is also compatible with the Microsoft Visual Studio and its compiler.
+It has been prepared mainly for use with an open gcc compiler in Windows (with MinGW) and Linux. 
+Recent library versions provide the initial implementation of audio input and output blocks also for Linux based on ALSA library.
+Nevertheless, the library is also compatible with Microsoft Visual Studio and its compiler.
+
+This is the clone of the project https://git.pg.edu.pl/dspe/DSPElib where it was previously hosted. 
 
 The main idea of the library is that DSP algorithm blocks correspond directly to C++ objects
 which allows the DSP algorithm to be implemented based on their block diagrams in a simplified manner.
-The algorithm is implemented by clocks definitions, objects (procesisng blocks) creation, and definition of connections between particular inputs and outputs.
+The algorithm is implemented by clocks' definitions, objects' (processing blocks) creation, and the definition of connections between particular inputs and outputs.
 
 - [Basic code example](#basic-code-example)
 - [Features](#features)
