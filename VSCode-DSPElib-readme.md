@@ -62,11 +62,28 @@ Preparation for working with DSPElib using Visual Studio Code
 11.	Linux required sound libraries (ALSA)
     -	sudo apt install libasound2
     -	sudo apt-get install libasound2-dev
-12.	Git configuration in Linux
+12.	WSL2 (Ubuntu) sound support 
+    - Based on:
+      - https://www.reddit.com/r/bashonubuntuonwindows/comments/17jpeu4/getting_audio_through_wslg_from_alsaportaudio/
+      - https://github.com/microsoft/wslg/issues/864
+    - sudo apt install alsa-utils  # not sure if this really is required
+    - sudo apt install libasound2-plugins 
+    - Add ~.asoundrd file:
+~~~
+pcm.!default {
+type pulse
+fallback "sysdefault"
+}
+ctl.!default {
+type pulse
+}
+~~~
+13.	Git configuration in Linux
     -	git config --global user.email "me@example.com"
     -	git config --global user.name "Your Name and Surname"
-13. Wiki
-    - https://git.pg.edu.pl/dspe/DSPElib/wikis
+14. Wiki
+    - https://github.com/marblok/DSPElib/wiki
+    - Previous version: https://git.pg.edu.pl/dspe/DSPElib/wikis 
 
 
 
