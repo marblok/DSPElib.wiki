@@ -59,7 +59,7 @@ Preparation for working with DSPElib using Visual Studio Code
     -	launch.json
 	-	debuger path might need updating
     -	https://code.visualstudio.com/docs/cpp/config-mingw
-11.	Linux required sound libraries
+11.	Linux required sound libraries (ALSA)
     -	sudo apt install libasound2
     -	sudo apt-get install libasound2-dev
 12.	Git configuration in Linux
